@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bubble Word Typing Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-container">
+    <div id="scoreboard">Score: 0 | Lives: 3</div>
+    <input type="text" id="word-input" placeholder="Type the word here..." disabled>
+    <button id="start-btn">Start Game</button>
+    <div id="game-over">
+        Game Over!<br>
+        Score: <span id="final-score"></span><br>
+        <button onclick="location.reload()">Play Again</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
